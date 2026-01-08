@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Todo List</h1>
+        </header>
+
+       <div class="input-group">
+            
+            <div class="input-wrapper task-wrapper">
+                <h5>Task</h5>
+                <input type="text" id="taskInput" placeholder="Add a todo...">
+            </div>
+
+            <div class="input-wrapper date-wrapper">
+                <h5>Date</h5> 
+                <input type="date" id="dateInput">
+            </div>
+
+            <button id="addBtn" class="btn-add">+</button>
+        </div>
+
+        <div class="controls">
+            <select id="filterSelect">
+                <option value="all">All</option>
+                <option value="completed">Completed</option>
+                <option value="pending">Pending</option>
+            </select>
+            <button id="deleteAllBtn" class="btn-danger">DELETE ALL</button>
+        </div>
+
+        <div class="list-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tasks</th>
+                        <th>Due Date</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="todoListBody">
+                    <tr id="emptyMessage">
+                        <td colspan="4" style="text-align:center;">No task found</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

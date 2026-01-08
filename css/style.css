@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #040a15;
+    color: #a2b8cf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #1a222e;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 5px 10px #08325a80;
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #ececec;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1rem;
+    align-items: flex-end;
+}
+
+input {
+    background-color: #151515;
+    border: 1.5px solid #404a55;
+    padding: 10px;
+    border-radius: 6px;
+    color: #ececec;
+    outline: none;
+}
+
+#taskInput {
+    flex-grow: 2;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-add {
+    background-color: #58a6ff;
+    color: #ececec;
+    font-size: 1.5rem;
+    padding: 4.5px 12px;
+}
+
+.btn-add:hover {
+    background-color: #409eff;
+}
+
+.btn-danger {
+    background-color: #f85149;
+    color: #ececec;
+    font-size: 0.8rem;
+    font-weight: bold;
+
+}
+
+.btn-danger:hover {
+    background-color: #d03a33;
+}
+
+.btn-action-check {
+    background-color: #2ea043;
+    color: #ececec;
+    margin-right: 5px;
+}
+
+.btn-action-delete {
+    background-color: #8b949e;
+    color: #ececec;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+select {
+    padding: 5px 10px;
+    background-color: #0d1117;
+    color: #ececec;
+    border: 1.5px solid #30363d;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+th {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #30363d;
+    color: #8b949e;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #21262d;
+}
+
+.status-completed {
+    color: #2ea043;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: #d29922;
+}
+
+.task-completed {
+    text-decoration: line-through;
+    color: #8b949e;
+}
+
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-wrapper {
+    flex-grow: 1; 
+}
+
+#taskInput {
+    width: 100%; 
+}
+
+.input-wrapper h5 {
+    color: #c9d1d9;
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
